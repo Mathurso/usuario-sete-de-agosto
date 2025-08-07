@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Book In - Aluno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="Book In.png" alt="Logo" id="logo"></div>
+        <div class="nav-container">
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#disponiveis" class="nav-link">Disponíveis</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="search-profile">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Digite o título, autor ou gênero..."> 
+                <button id="search-button">Pesquisar</button>
+                
+                <div id="results"></div>
+            </div>
+            <div class="icon"><i class="fas fa-bell"></i></div> 
+            <div class="icon profile-icon"><i class="fas fa-user"></i></div>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="left">
+            <div class="welcome-container">
+                <h1>Bem-vindo(a) ao <img src="Book In.png" alt="Logo" id="logo2"></h1>
+                <p class="subtitle"><em>Sua jornada virtual pela biblioteca!</em></p>
+            </div>
+            <div id="cat">
+                <h2>“O que devo ler agora?”</h2>
+                <p class="description"><em>Quer ler, mas não sabe onde encontrar um livro?</em></p>
+                <button onclick="scrollToSection('catalogo')">Ver catálogo de livros</button>
+            </div>
+        </section>
+        <section class="right">
+            <div class="right-content">
+                <h2>Disponíveis na Biblioteca</h2>
+                <p>Todos os livros disponíveis na biblioteca no momento.</p>
+                <div class="book-container">
+                    <img src="livroo.jpg" alt="Livro 1" class="book book1">
+                    <img src="livro2.jpg" alt="Livro 2" class="book book2">
+                    <img src="livro3.jpg" alt="Livro 3" class="book book3">
+                </div>
+                <button id="dsp" onclick="scrollToSection('disponiveis')">Ver agora</button>
+            </div>
+        </section>
+    </main>
+
+    <section id="catalogo" class="section">
+        <div class="section-content">
+            <h2>Catálogo de Livros</h2>
+            <p>Explore nossa coleção completa de livros</p>
+            <div class="genre-tabs">
+                <button class="genre-tab active" data-filter="all">Todos</button>
+                <button class="genre-tab" data-filter="fantasia">Fantasia</button>
+                <button class="genre-tab" data-filter="misterio">Mistério</button>
+                <button class="genre-tab" data-filter="romance">Romance</button>
+            </div>
+            
+            <div class="books-grid">
+                <!-- Livro 1 - Fantasia -->
+                <div class="catalog-book" data-genre="fantasia">
+                    <img src="livroo.jpg" alt="Livro 1">
+                    <h3>Coraline</h3>
+                    <p class="author">Autor: Neil Gaiman</p>
+                    <p class="genre">Gênero: Fantasia</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                
+                <!-- Livro 2 - Mistério -->
+                <div class="catalog-book" data-genre="misterio">
+                    <img src="livro2.jpg" alt="Livro 2">
+                    <h3>Sherlock Holmes: Um mistério em vermelho</h3>
+                    <p class="author">Autor: Arthur Conan</p>
+                    <p class="genre">Gênero: Mistério</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                
+                <!-- Livro 3 - Romance -->
+                <div class="catalog-book" data-genre="romance">
+                    <img src="livro3.jpg" alt="Livro 3">
+                    <h3>Os miseráveis</h3>
+                    <p class="author">Autor: Victor Hugo</p>
+                    <p class="genre">Gênero: Romance</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                
+                <!-- Livro 4 - Fantasia -->
+                <div class="catalog-book" data-genre="fantasia">
+                    <img src="livro4.jpg" alt="Livro 4">
+                    <h3>As crônicas de Narnia</h3>
+                    <p class="author">Autor: C. S. Lewis</p>
+                    <p class="genre">Gênero: Fantasia</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                <!-- Livro 5 - Fantasia -->
+                <div class="catalog-book" data-genre="fantasia">
+                    <img src="livro5.jpg" alt="Livro 5">
+                    <h3>Extraordinário</h3>
+                    <p class="author">Autor: R.J Palacio</p>
+                    <p class="genre">Gênero: Fantasia</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                <!-- Livro 6 - Fantasia -->
+                <div class="catalog-book" data-genre="romance">
+                    <img src="livro6.jpg" alt="Livro 6">
+                    <h3>A menina que roubava livros</h3>
+                    <p class="author">Autor: Markus Zusak</p>
+                    <p class="genre">Gênero: Romance</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                <!-- Livro 7 - Fantasia -->
+                <div class="catalog-book" data-genre="fantasia">
+                    <img src="livro7.jpg" alt="Livro 7">
+                    <h3>Biblioteca da meia-noite</h3>
+                    <p class="author">Autor: Matt Haig </p>
+                    <p class="genre">Gênero: Fantasia</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+                <!-- Livro 8 - Fantasia -->
+                <div class="catalog-book" data-genre="romance">
+                    <img src="livro8.jpg" alt="Livro 8">
+                    <h3>O pequeno principe </h3>
+                    <p class="author">Autor: Antoine de Saint-Exupéry </p>
+                    <p class="genre">Gênero: Romance</p>
+                    <button class="details-btn">Ver detalhes</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="disponiveis" class="section">
+        <div class="section-content">
+            <h2>Livros Disponíveis</h2>
+            <p>Confira os livros disponíveis para empréstimo:</p>
+            
+            <div class="available-books">
+                <!-- Livro 1 -->
+                <div class="available-book">
+                    <img src="livroo.jpg" alt="Livro 1">
+                    <div class="book-info">
+                        <h3>Coraline</h3>
+                        <p class="author">Autor: Neil Gaiman</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+                
+                <!-- Livro 2 -->
+                <div class="available-book">
+                    <img src="livro2.jpg" alt="Livro 2">
+                    <div class="book-info">
+                        <h3>Sherlock Holmes: Um mistério em vermelho</h3>
+                        <p class="author">Autor: Arthur Conan</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+                
+                <!-- Livro 3 -->
+                <div class="available-book">
+                    <img src="livro3.jpg" alt="Livro 3">
+                    <div class="book-info">
+                        <h3>Os miseráveis</h3>
+                        <p class="author">Autor: Victor Hugo</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+                
+                <!-- Livro 4 -->
+                <div class="available-book">
+                    <img src="livro4.jpg" alt="Livro 4">
+                    <div class="book-info">
+                        <h3>As crônicas de Narnia</h3>
+                        <p class="author">Autor: C. S. Lewis</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+                <!-- Livro 5 -->
+                <div class="available-book">
+                    <img src="livro5.jpg" alt="Livro 5">
+                    <div class="book-info">
+                        <h3>Extraordinário</h3>
+                        <p class="author">Autor: R.J Palacio</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+                <!-- Livro 6 -->
+                <div class="available-book">
+                    <img src="livro6.jpg" alt="Livro 6">
+                    <div class="book-info">
+                        <h3>A menina que roubava livros</h3>
+                        <p class="author">Autor: Markus Zusak</p>
+                        <p class="status available">Disponível</p>
+                        <button class="borrow-btn">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
